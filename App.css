@@ -1,0 +1,55 @@
+.app {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.categoryBox {
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.numBtn {
+  padding: 10px;
+  background: #222;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.numBtn:hover {
+  background: #444;
+}
+
+.formBox input {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 80%;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+button {
+  padding: 12px 20px;
+  background: #1f7cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.qr {
+  width: 260px;
+  height: auto;
+  margin: 20px auto;
+}
